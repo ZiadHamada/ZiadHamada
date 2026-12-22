@@ -1,6 +1,6 @@
 
 ## 🚀 About Me
-I'm a Junior Data Analyst
+I'm a Full Stack Developer
 
 
 
@@ -12,9 +12,9 @@ I'm a Junior Data Analyst
 
 
 ## 🛠 Skills
-Technical programming: Python, SQL, C++, java, C#.
+Technical programming: Javascript, Python, SQL, C++, java, C#.
 
-Tools and packages: Power BI, Excel, Tableau, Numpy, Pandas, , Matplotlib , Seaborn, Scipy, Scikit-Learn, Keras.
+Tools and packages: , Power BI, Excel, Tableau, Scikit-Learn, Keras.
 
 Soft Skills: Communication skills, Time management, Adaptability, Teamwork, Problem-solving skills, Domain knowledge, Selfmotivation,
 Ability to learn.
